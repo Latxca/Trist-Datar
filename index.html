@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trist Datar — a safe data-destruction workflow simulator by Aaron Sumler.">
+  <title>Trist Datar — Data Destruction Simulator</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">TD</div>
+      <div>
+        <p class="eyebrow">Aaron Sumler presents</p>
+        <h1>Trist Datar</h1>
+      </div>
+      <span class="window-label">Windows 11 concept</span>
+    </header>
+
+    <section class="notice" aria-label="Safety notice">
+      <span class="notice-icon" aria-hidden="true">!</span>
+      <div>
+        <strong>Simulation mode</strong>
+        <p>This prototype never reads, writes, deletes, or overwrites files. It demonstrates a review-first destruction workflow using temporary in-memory records only.</p>
+      </div>
+    </section>
+
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Controlled data lifecycle</p>
+        <h2>Make the final step deliberate.</h2>
+        <p class="hero-copy">Prepare a destruction plan, verify the scope, and walk through a zeroing operation without touching real data.</p>
+      </div>
+      <div class="shield" aria-hidden="true">⌁</div>
+    </section>
+
+    <section class="workspace" aria-label="Destruction plan simulator">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Step 1 of 3</p>
+          <h3>Review items</h3>
+        </div>
+        <button class="secondary-button" id="add-demo" type="button">＋ Add demo item</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Item</th><th>Size</th><th>Classification</th><th>Status</th></tr>
+          </thead>
+          <tbody id="item-list"></tbody>
+        </table>
+      </div>
+      <div class="actions">
+        <div class="scope-check"><span class="check" aria-hidden="true">✓</span><span>Scope reviewed — simulation records only</span></div>
+        <button class="primary-button" id="run-simulation" type="button">Run safe simulation <span aria-hidden="true">→</span></button>
+      </div>
+      <div class="progress-panel" id="progress-panel" hidden>
+        <div class="progress-copy"><strong id="progress-title">Preparing simulation…</strong><span id="progress-value">0%</span></div>
+        <div class="progress-track"><div class="progress-bar" id="progress-bar"></div></div>
+        <p id="progress-detail">No filesystem access is performed.</p>
+      </div>
+    </section>
+
+    <footer><span>Trist Datar · by Aaron Sumler</span><span>Safe prototype · v0.1</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
