@@ -1,0 +1,35 @@
+# Trist Datar Proprietary Source-Available License (TD-PSAL)
+
+**Copyright (c) 2026 Aaron Sumler. All Rights Reserved.**
+
+## 1. Purpose and Scope
+This License governs the use, inspection, and execution of the **Trist Datar** software, source code, binaries, and accompanying documentation (collectively, the "Software"). The Software is designed to permanently destroy, overwrite, and zero out digital data to prevent unauthorized third-party recovery or access.
+
+## 2. Grant of Personal Rights
+Subject to strict compliance with the terms of this License, Aaron Sumler ("Licensor") grants you ("User") a non-exclusive, non-transferable, revocable, royalty-free right to:
+* View and audit the source code in the official GitHub repository solely for personal verification and educational review.
+* Compile and execute the Software on hardware devices that you legally own or have explicit, verifiable administrative authorization to wipe.
+
+## 3. Strict Prohibitions
+You are strictly prohibited from doing any of the following without prior written consent from the Licensor:
+* **Redistribution:** You may not copy, fork for public distribution, mirror, upload, sell, lease, sublicense, or distribute the Software (in source or compiled binary form) to any third party or public repository.
+* **Derivative Works:** You may not modify, adapt, translate, reverse-engineer, or create derivative works based on the Software for distribution or commercial use.
+* **Unauthorized Execution:** You may not deploy, run, or weaponize the Software against any computer, storage medium, network, or data belonging to another person, organization, or entity without documented, explicit authorization.
+* **Attribution Removal:** You may not remove, obscure, or alter any copyright notices, author attributions, or license files included in the Software.
+
+## 4. Irreversible Data Destruction Warning
+The Software is engineered to permanently zero out and destroy data beyond forensic recovery. By downloading, compiling, or executing the Software, you acknowledge and accept that:
+* Data erased by the Software cannot be recovered by the Licensor or any third party.
+* You bear 100% of the responsibility for verifying target drives, partitions, and files prior to execution.
+
+## 5. Disclaimer of Warranty
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE LICENSOR MAKES NO GUARANTEE THAT DATA DESTRUCTION WILL PREVENT ALL POSSIBLE FORENSIC RECOVERY METHODS ON ALL HARDWARE TYPES (SUCH AS WEAR-LEVELED SOLID-STATE DRIVES).
+
+## 6. Limitation of Liability
+IN NO EVENT SHALL AARON SUMLER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, ACCIDENTAL LOSS OF DATA, BUSINESS INTERRUPTION, HARDWARE DAMAGE, OR LEGAL CONSEQUENCES ARISING FROM MISUSE) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT, ARISING IN ANY WAY OUT OF THE USE OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+## 7. Termination
+This License and the rights granted hereunder will terminate automatically without notice if you fail to comply with any term or condition of this License. Upon termination, you must immediately cease all use of the Software and destroy all copies in your possession.
+
+## 8. Governing Law
+This License shall be governed by and construed in accordance with the laws of the State of Louisiana, United States, without regard to its conflict of law principles.
