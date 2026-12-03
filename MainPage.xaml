@@ -1,0 +1,57 @@
+<Page
+    x:Class="TristDatar.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Background="#0E1117">
+    <ScrollViewer>
+        <Grid MaxWidth="1000" Margin="40,30">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+                <RowDefinition Height="Auto" />
+            </Grid.RowDefinitions>
+            <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,28">
+                <Border Width="48" Height="48" CornerRadius="12" Background="#66D9A8">
+                    <TextBlock Text="TD" Foreground="#092117" FontSize="18" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center" />
+                </Border>
+                <StackPanel Margin="16,0,0,0">
+                    <TextBlock Text="AARON SUMLER PRESENTS" Foreground="#66D9A8" FontSize="11" FontWeight="Bold" />
+                    <TextBlock Text="Trist Datar 1.2" Foreground="#EDF2F7" FontSize="24" FontWeight="SemiBold" />
+                </StackPanel>
+            </StackPanel>
+            <Border Grid.Row="1" Background="#2A2517" BorderBrush="#725E2B" BorderThickness="1" CornerRadius="10" Padding="16" Margin="0,0,0,24">
+                <StackPanel>
+                    <TextBlock Text="SAFE UWP MODE" Foreground="#F2C96D" FontWeight="Bold" />
+                    <TextBlock Text="This app is sandboxed and never deletes, overwrites, or accesses arbitrary files. It only demonstrates an in-memory review workflow." Foreground="#CBBB83" TextWrapping="Wrap" Margin="0,5,0,0" />
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="2" Background="#171C25" BorderBrush="#2C3544" BorderThickness="1" CornerRadius="14" Padding="28" Margin="0,0,0,24">
+                <StackPanel>
+                    <TextBlock Text="OWNER-ONLY PREFLIGHT · VERSION 1.2" Foreground="#66D9A8" FontSize="12" FontWeight="Bold" />
+                    <TextBlock Text="Review before the final step." Foreground="#EDF2F7" FontSize="34" FontWeight="SemiBold" Margin="0,10,0,8" />
+                    <TextBlock Text="UWP identity and sandbox status are shown below. UWP apps cannot elevate to administrator or prove who owns a PC; use Windows ACLs and BitLocker for real protection." Foreground="#97A4B5" TextWrapping="Wrap" Margin="0,0,0,24" />
+                    <TextBlock x:Name="UserStatus" Text="Current account: checking…" Foreground="#EDF2F7" FontSize="15" Margin="0,0,0,8" />
+                    <TextBlock Text="Administrator elevation: unavailable to UWP apps (sandboxed)" Foreground="#F2C96D" FontSize="15" Margin="0,0,0,8" />
+                    <TextBlock Text="Device ownership/domain: must be enforced by Windows policy or an enterprise management agent" Foreground="#F2C96D" TextWrapping="Wrap" FontSize="15" />
+                </StackPanel>
+            </Border>
+            <Border Grid.Row="3" Background="#171C25" BorderBrush="#2C3544" BorderThickness="1" CornerRadius="14" Padding="28">
+                <StackPanel>
+                    <Grid>
+                        <Grid.ColumnDefinitions><ColumnDefinition /><ColumnDefinition Width="Auto" /></Grid.ColumnDefinitions>
+                        <TextBlock Text="Demo review queue" Foreground="#EDF2F7" FontSize="21" FontWeight="SemiBold" />
+                        <Button Grid.Column="1" Content="Run safe simulation" Click="RunSimulation_Click" Padding="16,9" />
+                    </Grid>
+                    <ListView x:Name="Items" Margin="0,18,0,18" Background="#202733" Foreground="#EDF2F7" BorderBrush="#2C3544" BorderThickness="1">
+                        <x:String>Quarterly export — demo.csv     2.4 MB     Ready</x:String>
+                        <x:String>Archive sample — demo.zip     18.7 MB     Ready</x:String>
+                        <x:String>Customer record — demo.json     840 KB     Ready</x:String>
+                    </ListView>
+                    <ProgressBar x:Name="SimulationProgress" Minimum="0" Maximum="100" Height="8" />
+                    <TextBlock x:Name="Status" Text="Ready — simulation records only" Foreground="#97A4B5" Margin="0,10,0,0" />
+                </StackPanel>
+            </Border>
+        </Grid>
+    </ScrollViewer>
+</Page>
